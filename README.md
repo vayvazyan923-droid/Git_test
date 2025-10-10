@@ -27,7 +27,7 @@ Auto - это современный веб-приложение для прод
 
 ```bash
 # Клонирование репозитория
-git clone https://github.com/your-username/nasman-auto.git
+git clone [https://github.com/your-username/nasman-auto.git](https://github.com/vayvazyan923-droid/Git_test/tree/main/Flask)
 cd nasman-auto
 
 # Установка зависимостей
