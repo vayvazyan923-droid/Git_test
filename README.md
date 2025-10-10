@@ -31,7 +31,7 @@ git clone [https://github.com/your-username/nasman-auto.git](https://github.com/
 cd nasman-auto
 
 # Установка зависимостей
-pip install -r requirements.txt
+pip install flask
 
 # Инициализация базы данных
 python init_db.py
