@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+
+{% block title %}Каталог - STOKMAN{% endblock %}
+
+{% block content %}
+<section class="">
+    <form method="" action="/catalog">
+        <select name="brand">
+            <option value="Mercedes">Mercedes</option>
+            <option value="Audi">Audi</option>
+            <option value="BMW">BMW</option>
+            <option value="Toyota">Toyota</option>
+
+        </select>
+
+        <select name="model">
+            <option value="">Модель</option>
+        </select>
+
+        <select name="price">
+            <option value="">Цена</option>
+            <option value="3700000">3700000</option>
+            <option value="3700000-540000">3,7-5,4 млн</option>
+            <option value="2750">5400000</option>
+        </select>
+
+        <button type="">Найти</button>
+    </form>
+</section>
+
+<section class="car-list">
+    {% for car in cars %}
+    <div class="car-card">
+        <img src="{{ car.image_url }}" alt="{{ car.name }}">
+        <div class="car-info">
+            <h2>{{ car.name }}</h2>
+            <p>Цена: {{ car.price }} ₽</p>
+            <p>Год: {{ car.year }}</p>
+            <p>Пробег: {{ car.mileage }} км</p>
+            <a href="/car/{{ car.id }}" class="btn">Подробнее</a>
+        </div>
+    </div>
+    {% endfor %}
+</section>
+{% endblock %}

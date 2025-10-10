@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{% block title %}{{ }} - STOKMAN{% endblock %}
+
+{% block content %}
+<section class="">
+    <div class="">
+        <img src="{{ }}" alt="{{  }}">
+    </div>
+
+    <div class="">
+        <h1>{{ car.name }}</h1>
+        <p><strong>Цена:</strong> {{ car.price }} ₽</p>
+        <p><strong>Год выпуска:</strong> {{ car.year }}</p>
+        <p><strong>Пробег:</strong> {{ car.mileage }} км</p>
+        <p><strong>Цвет:</strong> {{ car.color }}</p>
+
+        <button class="">Оставить заявку</button>
+    </div>
+</section>
+{% endblock %}
